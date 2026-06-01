@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://o2fwkdfag0us"]
+
+[ext_resource type="Script" uid="uid://djoe0agxc85c" path="res://test/test_player_movement/player.gd" id="1_vhk8o"]
+
+[node name="Player" type="Node2D" unique_id=1586010858]
+script = ExtResource("1_vhk8o")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=473807608]
+points = PackedVector2Array(0, 0, 0, 16)
+width = 16.0
+default_color = Color(0.96691567, 0.58738345, 0.6419709, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2

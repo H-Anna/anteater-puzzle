@@ -1,0 +1,30 @@
+[gd_resource type="TileSet" format=3 uid="uid://ddrlx14b1ak2t"]
+
+[ext_resource type="Texture2D" uid="uid://bpsnqc80mid32" path="res://assets/test_tileset.png" id="1_0jx44"]
+[ext_resource type="PackedScene" uid="uid://o2fwkdfag0us" path="res://test/test_player_movement/player.tscn" id="2_14pkx"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_14pkx"]
+texture = ExtResource("1_0jx44")
+texture_region_size = Vector2i(32, 32)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0jx44"]
+texture = ExtResource("1_0jx44")
+texture_region_size = Vector2i(32, 32)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_vgsom"]
+scenes/1/scene = ExtResource("2_14pkx")
+
+[resource]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 12
+physics_layer_0/collision_mask = 3
+sources/0 = SubResource("TileSetAtlasSource_14pkx")
+sources/1 = SubResource("TileSetAtlasSource_0jx44")
+sources/2 = SubResource("TileSetScenesCollectionSource_vgsom")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bab7n1kcs7m2c"]
+
+[ext_resource type="Script" uid="uid://bc1wip6pnx75g" path="res://debug/debug_display_input_event.gd" id="1_jitpl"]
+
+[node name="DebugDisplayInputEvent" type="Label" unique_id=1232890694]
+theme_override_font_sizes/font_size = 32
+text = "input event name"
+script = ExtResource("1_jitpl")
+actions = Array[StringName]([&"up", &"down", &"left", &"right"])
+visible_duration = 0.1
+fade_duration = 1.0
